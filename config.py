@@ -1,0 +1,7 @@
+BOOTSTRAP_SERVERS = "localhost:9092"
+
+USER_PREFIX = "sergiy"
+
+BUILDING_SENSORS_TOPIC = f"{USER_PREFIX}_building_sensors"
+TEMPERATURE_ALERTS_TOPIC = f"{USER_PREFIX}_temperature_alerts"
+HUMIDITY_ALERTS_TOPIC = f"{USER_PREFIX}_humidity_alerts"
